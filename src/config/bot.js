@@ -24,8 +24,8 @@ export const botConfig = {
     activities: [
       {
         name: "Made with ❤️", // required by Discord API, not shown in the client
-        state: "hello world!",     // this is what people actually see
-        type: 4,               // Custom
+        state: "hello world!!",     // this is what people actually see
+        type: 3,               // Custom
       },
     ],
   },
