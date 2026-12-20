@@ -11,7 +11,7 @@ export const botConfig = {
   // - "invisible" = appears offline
   presence: {
     // Current online state shown on Discord.
-    status: "dnd",
+    status: "online",
 
     // Activity lines shown under the bot name.
     // `type` number mapping from Discord:
@@ -24,8 +24,8 @@ export const botConfig = {
     activities: [
       {
         name: "Made with ❤️", // required by Discord API, not shown in the client
-        state: "hello world!!",     // this is what people actually see
-        type: 3,               // Custom
+        state: "Made with ❤️",     // this is what people actually see
+        type: 4,               // Custom
       },
     ],
   },
