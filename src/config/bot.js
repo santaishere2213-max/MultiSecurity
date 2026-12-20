@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Made with ❤️", // required by Discord API, not shown in the client
-        state: "Made with ❤️",     // this is what people actually see
+        state: "Watching Multi Hub",     // this is what people actually see
         type: 3,               // Custom
       },
     ],
